@@ -41,7 +41,7 @@ In progress: **[PixelForge](https://github.com/XenofonGk/PixelForge)**, a C++17 
 ## Stack
 
 - **Frontend:** TypeScript · React · Next.js · TanStack Start · Tailwind
-- **Backend:** C# · ASP.NET Core · EF Core · Python · FastAPI · PHP · Symfony
+- **Backend:** C# · ASP.NET Core · EF Core · Node.js · Fastify · Python · FastAPI · PHP · Symfony
 - **Data:** PostgreSQL · SQL Server · Supabase
-- **Ops:** Docker · GitHub Actions · Cloudflare · OpenTofu · Prometheus · Grafana
-- **Testing:** Jest · React Testing Library · axe-core · Playwright
+- **Ops:** Docker · GitHub Actions · AWS (S3) · Cloudflare · OpenTofu · Prometheus · Grafana
+- **Testing:** Jest · React Testing Library · Vitest · MSTest · axe-core · Playwright
